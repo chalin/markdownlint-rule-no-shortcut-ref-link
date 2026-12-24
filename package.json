@@ -47,6 +47,6 @@
     "markdownlint": "^0.40.0",
     "markdownlint-cli2": "^0.24.0",
     "markdownlint-rule-helpers": "^0.30.0",
-    "npm-check-updates": "^19.4.1"
+    "npm-check-updates": "^23.1.0"
   }
 }
