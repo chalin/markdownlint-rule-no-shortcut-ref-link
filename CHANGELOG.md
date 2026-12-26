@@ -37,7 +37,8 @@ and this project adheres to
 
 - Initial release.
 
-[Unreleased]: #
+[Unreleased]:
+  https://github.com/chalin/markdownlint-rule-no-shortcut-ref-link/compare/v0.4.0...HEAD
 [v0.4.0]:
   https://github.com/chalin/markdownlint-rule-no-shortcut-ref-link/compare/v0.3.1...v0.4.0
 [v0.3.1]:
